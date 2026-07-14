@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Claude GitHub Actions Integration</title>
+    <title>Claude AI GitHub Actions Integration</title>
     <style>
         * {
             margin: 0;
@@ -25,9 +25,21 @@
             background: white;
             border-radius: 10px;
             box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
-            max-width: 600px;
+            max-width: 680px;
             width: 100%;
             padding: 40px;
+        }
+        .badge {
+            display: inline-block;
+            background: #eef0ff;
+            color: #4c3f91;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            padding: 6px 12px;
+            border-radius: 999px;
+            margin-bottom: 16px;
         }
         h1 {
             color: #667eea;
@@ -44,6 +56,37 @@
         p {
             margin-bottom: 15px;
             color: #555;
+        }
+        h2 {
+            font-size: 16px;
+            color: #444;
+            margin: 25px 0 12px;
+        }
+        .ai-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+        .ai-feature {
+            background: #f7f7fc;
+            border: 1px solid #eee;
+            border-radius: 8px;
+            padding: 14px;
+        }
+        .ai-feature strong {
+            display: block;
+            color: #667eea;
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+        .ai-feature span {
+            font-size: 13px;
+            color: #666;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
         }
         .button {
             display: inline-block;
@@ -70,27 +113,49 @@
 </head>
 <body>
     <div class="container">
-        <h1>Claude GitHub Actions Integration</h1>
-        <p class="subtitle">Seamless AI-powered automation for your GitHub workflows</p>
-        
+        <span class="badge">🤖 Powered by Claude AI</span>
+        <h1>Claude AI GitHub Actions Integration</h1>
+        <p class="subtitle">Bring large language model intelligence directly into your GitHub workflows</p>
+
         <div class="content">
-            <p>Welcome to the Claude GitHub Actions Integration. This tool enables you to leverage AI-powered capabilities directly in your GitHub Actions workflows.</p>
-            
+            <p>This integration connects <strong>Claude</strong>, Anthropic's AI assistant, to your GitHub repository so it can read issues and pull requests, understand your codebase, and take action — all triggered from a simple <code>@claude</code> mention.</p>
+
+            <h2>What Claude AI can do for your repo</h2>
+            <div class="ai-features">
+                <div class="ai-feature">
+                    <strong>Code Understanding</strong>
+                    <span>Reads and reasons about your codebase to answer questions and plan changes.</span>
+                </div>
+                <div class="ai-feature">
+                    <strong>Automated Code Review</strong>
+                    <span>Analyzes diffs for bugs, security issues, and style problems.</span>
+                </div>
+                <div class="ai-feature">
+                    <strong>Issue Triage</strong>
+                    <span>Classifies and responds to issues, then implements straightforward fixes.</span>
+                </div>
+                <div class="ai-feature">
+                    <strong>Natural Language Automation</strong>
+                    <span>Turns plain-English requests in comments into committed code changes.</span>
+                </div>
+            </div>
+
             <p>Features:</p>
-            <ul style="margin-left: 20px; margin-bottom: 15px;">
-                <li>Automated code analysis and review</li>
+            <ul>
+                <li>AI-powered code analysis and review</li>
                 <li>Intelligent CI/CD pipeline management</li>
                 <li>AI-assisted development workflows</li>
-                <li>Real-time feedback and suggestions</li>
+                <li>Real-time, context-aware feedback and suggestions</li>
+                <li>Natural language driven issue-to-PR automation</li>
             </ul>
-            
+
             <p>Get started by configuring your GitHub Actions workflow to integrate with Claude's powerful AI capabilities.</p>
         </div>
-        
+
         <a href="#" class="button">Learn More</a>
-        
+
         <footer>
-            <p>&copy; 2024 Claude GitHub Actions Integration. All rights reserved.</p>
+            <p>&copy; 2026 Claude AI GitHub Actions Integration. All rights reserved.</p>
         </footer>
     </div>
 </body>
